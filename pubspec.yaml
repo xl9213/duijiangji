@@ -1,0 +1,16 @@
+name: self_drive_talk
+description: 自驾小团队WebRTC对讲PTT
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  metered_realtime: ^0.0.6
+  flutter_webrtc: ^0.9.46
+  provider: ^6.1.1
+
+flutter:
+  uses-material-design: true
